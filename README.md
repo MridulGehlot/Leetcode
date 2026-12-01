@@ -179,6 +179,7 @@ All My Solutions of Leetcode problems
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MridulGehlot/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/MridulGehlot/Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/MridulGehlot/Leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/MridulGehlot/Leetcode/tree/master/0062-unique-paths) |
@@ -281,6 +282,7 @@ All My Solutions of Leetcode problems
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MridulGehlot/Leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/MridulGehlot/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/MridulGehlot/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/MridulGehlot/Leetcode/tree/master/0143-reorder-list) |
@@ -290,6 +292,7 @@ All My Solutions of Leetcode problems
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/MridulGehlot/Leetcode/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/MridulGehlot/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/MridulGehlot/Leetcode/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/MridulGehlot/Leetcode/tree/master/0206-reverse-linked-list) |
